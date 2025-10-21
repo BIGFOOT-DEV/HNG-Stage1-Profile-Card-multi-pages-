@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact me</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="resetstylesheet.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet" />
+    <script
+      src="https://kit.fontawesome.com/e7b05b5935.js"
+      crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <main>
+      <h2 class="contact-card">Contact Us</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Full Name</label>
+        <input
+          id="name"
+          type="text"
+          data-testid="test-contact-name"
+          aria-describedby="#namehelp"
+          required />
+        <small id="error-name" data-testid="test-contact-error-name"></small>
+        <small id="namehelp" class="form-text">
+          Please enter your full name.
+        </small>
+
+        <label for="email">Email</label>
+        <input
+          id="email"
+          type="email"
+          data-testid="test-contact-email"
+          aria-describedby="#emailhelp"
+          required />
+        <small id="error-email" data-testid="test-contact-error-email"></small>
+        <small id="emailhelp" class="form-text">
+          Please enter a valid email address.
+        </small>
+
+        <label for="subject">Subject</label>
+        <input
+          id="subject"
+          type="text"
+          data-testid="test-contact-subject"
+          aria-describedby="#subjecthelp"
+          required />
+        <small
+          id="error-subject"
+          data-testid="test-contact-error-subject"></small>
+        <small id="subjecthelp" class="form-text">
+          Please enter a subject.
+        </small>
+
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          rows="5"
+          data-testid="test-contact-message"
+          aria-describedby="#messagehelp"
+          required></textarea>
+        <small
+          id="error-message"
+          data-testid="test-contact-error-message"></small>
+        <small id="messagehelp" class="form-text">
+          Please enter a message.
+        </small>
+
+        <button type="submit" data-testid="test-contact-submit">Send</button>
+
+        <p
+          class="successMsg"
+          id="successMsg"
+          data-testid="test-contact-success"
+          hidden>
+          ✅ Message sent successfully!
+        </p>
+      </form>
+
+      <nav class="navigation">
+        <ul>
+          <li>
+            <a href="/index.html" data-testid="test-contact-home-link">
+              <i class="fas fa-home"></i> Home
+            </a>
+          </li>
+
+          <li>
+            <a href="/about.html" data-testid="test-contact-about-link">
+              <i class="fas fa-user"></i> About Me
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
