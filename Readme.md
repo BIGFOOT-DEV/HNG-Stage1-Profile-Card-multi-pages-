@@ -46,19 +46,26 @@ Clone or Download the Repository
 
 If this project is in a GitHub repository, you would clone it:
 
-git clone [your-repo-url]
+git clone [https://hng-stage1-profile.netlify.app/]
 cd profile-card-project
 
 If you only have the files, ensure they are all in the correct directory structure:
 
 .
 ├── index.html
+
 ├── about.html
+
 ├── contact.html
+
 ├── style.css
+
 ├── resetstylesheet.css
+
 ├── script.js
+
 └── Image/ (folder)
+
 └── github.jpg (profile picture)
 
 (Note: All HTML pages reference the image path as /Image/github.jpg. Please ensure your profile image is located in the Image folder and is named github.jpg for it to display correctly.)\*
